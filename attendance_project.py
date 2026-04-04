@@ -1,4 +1,4 @@
-import pracyise as p
+import pracyise as p#a module built by me got code in pracyise.oy
 import time as t
 
 excel_path = '/home/virat/Documents/attendance.xlsx'
