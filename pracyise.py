@@ -4,7 +4,7 @@ from deepface import DeepFace  as df
 import os
 import time as t
 
-def empty_cell(path,row):
+def empty_cell(path,row):#find the empty cell of the particular row
   wb = load_workbook(path)
   ws = wb.active
   for col in range(1, 100):  # check first 100 columns
@@ -15,7 +15,7 @@ def empty_cell(path,row):
         break
   return new_cell    
 
-def find_cell_by_value(value,path):
+def find_cell_by_value(value,path):#find cell no, after taking value
   
   wb = load_workbook(path)
   ws = wb.active
@@ -26,7 +26,7 @@ def find_cell_by_value(value,path):
 
   
       
-def match_img(img1,folder):
+def match_img(img1,folder):#match image
    for i in os.listdir(folder):
     image2 = os.path.join(folder,i)
 
