@@ -1,20 +1,17 @@
-import pracyise as p#a module built by me got code in pracyise.oy
-import time as t
-
-excel_path = '/home/virat/Documents/attendance.xlsx'
-path = '/home/virat/images/'
-
-date = t.strftime('%h-%m')
 
 
-img = p.webcam()
-match = p.match_img(img,path)
-time = t.strftime('%H-%M')
 
-print(match)
+images = input('Enter the path of the image folder')
+excel = input('Enter the path of the excel file')
 
-p.add_in_excel(match,time,date,excel_path)
-print('all work done')
+choice = input('Do you want to \nSetup the file : s\nGive Atendance :a').lower()
 
+if choice == 's':
+    p.excel_date(excel)
+if choice == 'a':
+    img = p.webcam()
+    name = p.match_img(img,images)
+    p.fill_attendance(excel,name)
+   
 
 
